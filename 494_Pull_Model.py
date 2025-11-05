@@ -337,8 +337,6 @@ if __name__ == "__main__":
 # In[43]:
 
 
-# outing_stats_no_outs.py
-# pip install pybaseball pandas numpy
 from pybaseball import playerid_lookup, statcast_pitcher
 import pandas as pd
 import numpy as np
@@ -418,7 +416,7 @@ def summarize_pitcher_outing(sc_all: pd.DataFrame, pitcher_id: int, game_id=None
         HR=int(hr_mask.sum())
     )
 
-    # per-inning breakdown WITHOUT outs/IP
+    # per-inning breakdown
     inning_df = (
         pd.DataFrame({
             'inning': lastp['inning'],
